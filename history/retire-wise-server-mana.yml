@@ -1,7 +1,7 @@
 url: https://sgnzli35s4.execute-api.us-east-1.amazonaws.com/mana/health
 status: up
 code: 200
-responseTime: 76
-lastUpdated: 2026-12-29T04:27:50.802Z
+responseTime: 30
+lastUpdated: 2026-12-30T03:05:35.368Z
 startTime: 2026-03-26T23:03:08.694Z
 generator: Upptime <https://github.com/upptime/upptime>
